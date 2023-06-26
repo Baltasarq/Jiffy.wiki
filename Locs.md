@@ -20,7 +20,7 @@ La típica mesa de centro.
 [televisor]
 @syn = tv
 
-Si no fuera por el tamaño de la parte trasera (es de tuvo), no tendría nada de especial.
+Si no fuera por el tamaño de la parte trasera (es de tubo), no tendría nada de especial.
 
 [tresillo]
 @syn = sofá, sillón
