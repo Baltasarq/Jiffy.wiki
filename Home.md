@@ -12,9 +12,10 @@ Así, lo que en **Squiffy** se marca como una sección, en **Jiffy** es una loca
 Un código de ejemplo simple sería el siguiente, un extracto de lAnchoa:
 
 ```Markdown
-@title = "lAnchoa"
-@author = "baltasarq@gmail.com"
-@intro = "¡Cómete una anchoa!"
+@title = lAnchoa
+@author = baltasarq@gmail.com
+@intro = ¡Cómete una anchoa!
+
 
 [[Cocina]]
 La cocina es tremendamente austera, con solo una puerta entre el [[salón]] y ella. Un [frigorífico] se arrincona contra la esquina, mientras el [fregadero] se sitúa al final de una [mesado] entre ellos.
