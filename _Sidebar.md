@@ -1,3 +1,5 @@
 [Jiffy](Home)
-- [Locs]
-- [Objs]
+- [[Locs]]
+- [[Objs]]
+- [[Vars]]
+- [[Links]]
