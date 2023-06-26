@@ -10,5 +10,8 @@ A continuación, se indican las variables de configuración que ya existen antes
 
 |Variable|Significado                                                        |Ejemplo|
 |--------|-------------------------------------------------------------------|-------|
+|title   | Establece el título del relato.                                   |@title = lAnchoa |
+|author  | Establece el título del relato.                                   |@author = Baltasar |
+|intro   | Establece la introducción del relato.                             |@intro = ¡Empieza la aventura! |
 |syn     | Establece los sinónimos de un [objeto](Objs) o [localidad](Locs). | @syn = sofá, tresillo|
 
