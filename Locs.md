@@ -1,4 +1,4 @@
-Las localidades se marcan con su nombre entre dobles corchetes ('[' y ']'), para poder distinguirlas de los [objetos)(Objs). A continuación, se pueden incluir variables, y lo principal es, por supuesto, la descripción de la misma.
+Las localidades se marcan con su nombre entre dobles corchetes ('[' y ']'), para poder distinguirlas de los [objetos](Objs). A continuación, se pueden incluir variables, y lo principal es, por supuesto, la descripción de la misma.
 
 ```Markdown
 [[Salón]]
