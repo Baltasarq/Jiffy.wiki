@@ -7,7 +7,7 @@
 Si en juego clásico nos encontramos con localidades, personajes y objetos, como se espera **fi.js**, **Squiffy** simplemente crea secciones y pasajes, que no tienen por qué asimilarse a estos conceptos. De hecho, **Jiffy** hace esta asimilación porque al generar código para **fi.js**, necesita precisamente poder distinguir entre ellos.
 
 
-Así, lo que en **Squiffy** se marca como una sección, en **Jiffy** es una localidad, mientras que lo que en la primera es un pasaje, en esta herramienta es un objeto. Para poder distinguir entre distintos tipos de objetos (escenario, portables...), se utilizan variables, a las que siempre se les antepone la arroba ('@').
+Así, lo que en **Squiffy** se marca como una sección, en **Jiffy** es una [localidad](Locs), mientras que lo que en la primera es un pasaje, en esta herramienta es un [objeto](Objs). Para poder distinguir entre distintos tipos de objetos (escenario, portables...), se utilizan variables, a las que siempre se les antepone la arroba ('@').
 
 Un código de ejemplo simple sería el siguiente, un extracto de lAnchoa:
 
