@@ -31,7 +31,7 @@ De acero inoxidable.
 [mesado]
 Una larga plancha de piedra que... **no** es mármol de carrara.
 
-[[Salón]]
+[[salon|Salón]]
 @syn = sala
 El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [radio|vieja radio], con una [mesa] en el medio, mientras tres puertas en los extremos permiten dirigirse a la [[cocina]], el [[dormitorio]] y a la [[calle]].
 
@@ -62,7 +62,7 @@ Pues sí, es una mesilla, pero no tiene ni cajones ni nada.
 
 [[calle]]
 
-Aquí no hay nada que hacer.
+Aquí no hay nada que hacer, pero puedes volver al [[salón]].
 
 ...
 ```
