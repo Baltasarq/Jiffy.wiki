@@ -12,10 +12,10 @@ Así, lo que en **Squiffy** se marca como una sección, en **Jiffy** es una [loc
 Un código de ejemplo simple sería el siguiente, un extracto de lAnchoa:
 
 ```Markdown
-@title = lAnchoa
+[[lAnchoa]]
 @author = baltasarq@gmail.com
-@intro = ¡Cómete una anchoa!
 
+¡Cómete una anchoa!
 
 [[Cocina]]
 La cocina es tremendamente austera, con solo una puerta entre el [[salón]] y ella. Un [frigorífico] se arrincona contra la esquina, mientras el [fregadero] se sitúa al final de una [mesado] entre ellos.
@@ -33,7 +33,7 @@ Una larga plancha de piedra que... **no** es mármol de carrara.
 
 [[Salón]]
 @syn = sala
-El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]], el [[dormitorio]] y a la [[calle]].
+El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [radio|vieja radio], con una [mesa] en el medio, mientras tres puertas en los extremos permiten dirigirse a la [[cocina]], el [[dormitorio]] y a la [[calle]].
 
 [mesa]
 La típica mesa de centro.
@@ -41,7 +41,7 @@ La típica mesa de centro.
 [televisor]
 @syn = tv
 
-Si no fuera por el tamaño de la parte trasera (es de tuvo), no tendría nada de especial.
+Si no fuera por el tamaño de la parte trasera (es de tubo), no tendría nada de especial.
 
 [tresillo]
 @syn = sofá, sillón
@@ -52,12 +52,17 @@ Un sofá y dos sillones.
 La radio **no** funciona.
 
 [[Dormitorio]]
-Solo hay una [cama] y una desvencijada mesilla.
+Solo hay una [cama] y una desvencijada [mesilla].
 
 [cama]
 Empujas el colchón hacia abajo y una nubecilla de polvo se eleva sobre tu mano...
 
+[mesilla|mesilla de noche]
+Pues sí, es una mesilla, pero no tiene ni cajones ni nada.
+
 [[calle]]
+
 Aquí no hay nada que hacer.
 
+...
 ```
