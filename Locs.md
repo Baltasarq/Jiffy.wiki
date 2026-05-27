@@ -2,7 +2,7 @@ Las localidades se marcan con su [[nombre]] entre dobles corchetes ('[' y ']'), 
 
 ```Markdown
 [[Salón]]
-El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]], el [[dormitorio]] y a la [[calle]].
+El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
 ```
 
 Una [variable](Var) muy común es `@syn`, que permite incluir una o varias palabras sinónimas separadas por comas.
@@ -11,22 +11,22 @@ Los [objetos](Objs) deben aparecer tras la descripción, con su nombre entre cor
 
 ```Markdown
 [[Salón]]
-@syn = sala
-El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]], el [[dormitorio]] y a la [[calle]].
+@syn = "sala"
+El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
 
 [mesa]
 La típica mesa de centro.
 
 [televisor]
-@syn = tv
+@syn = "tv"
 
 Si no fuera por el tamaño de la parte trasera (es de tubo), no tendría nada de especial.
 
 [tresillo]
-@syn = sofá, sillón
+@syn = "sofa, sillon"
 Un sofá y dos sillones.
 
 [radio]
-@syn = receptor
+@syn = "receptor"
 La radio **no** funciona.
 ```
