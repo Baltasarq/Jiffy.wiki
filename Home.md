@@ -13,15 +13,15 @@ Un código de ejemplo simple sería el siguiente, un extracto de lAnchoa:
 
 ```Markdown
 [[lAnchoa]]
-@author = baltasarq@gmail.com
+@author = "baltasarq@gmail.com"
 
 ¡Cómete una anchoa!
 
 [[Cocina]]
-La cocina es tremendamente austera, con solo una puerta entre el [[salón]] y ella. Un [frigorífico] se arrincona contra la esquina, mientras el [fregadero] se sitúa al final de una [mesado] entre ellos.
+La cocina es tremendamente austera, con solo una puerta entre el [[salon | salón]](n) y ella. Un [frigorífico] se arrincona contra la esquina, mientras el [fregadero] se sitúa al final de una [mesado] entre ellos.
 
 [frigorífico]
-@syn = frigo, nevera
+@syn = "frigo, nevera"
 
 Pues sí, una nevera blanca y alta, de las de siempre.
 
@@ -31,20 +31,20 @@ De acero inoxidable.
 [mesado]
 Una larga plancha de piedra que... **no** es mármol de carrara.
 
-[[salon|Salón]]
-@syn = sala
-El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [radio|vieja radio], con una [mesa] en el medio, mientras tres puertas en los extremos permiten dirigirse a la [[cocina]], el [[dormitorio]] y a la [[calle]].
+[[salon | Salón]]
+@syn = "sala"
+El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [radio | vieja radio], con una [mesa] en el medio, mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
 
 [mesa]
 La típica mesa de centro.
 
 [televisor]
-@syn = tv
+@syn = "tv"
 
 Si no fuera por el tamaño de la parte trasera (es de tubo), no tendría nada de especial.
 
 [tresillo]
-@syn = sofá, sillón
+@syn = "sofa, sillon"
 Un sofá y dos sillones.
 
 [radio]
@@ -52,17 +52,17 @@ Un sofá y dos sillones.
 La radio **no** funciona.
 
 [[Dormitorio]]
-Solo hay una [cama] y una desvencijada [mesilla].
+Solo hay una [cama] y una desvencijada [mesilla]. Puedes volver al [[salon | salón]](o).
 
 [cama]
 Empujas el colchón hacia abajo y una nubecilla de polvo se eleva sobre tu mano...
 
-[mesilla|mesilla de noche]
+[mesilla | mesilla de noche]
 Pues sí, es una mesilla, pero no tiene ni cajones ni nada.
 
-[[calle]]
+[[Calle]]
 
-Aquí no hay nada que hacer, pero puedes volver al [[salón]].
+Aquí no hay nada que hacer, pero puedes volver al [[salon | salón]](s).
 
 ...
 ```
