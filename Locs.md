@@ -12,7 +12,7 @@ Los [objetos](Objs) deben aparecer tras la descripción, con su nombre entre cor
 ```Markdown
 [[salon | Salón]]
 @syn = "sala"
-El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
+El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [radio | vieja radio], con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
 
 [mesa]
 La típica mesa de centro.
