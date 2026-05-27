@@ -5,7 +5,7 @@ Las localidades se marcan con su [[nombre]] entre dobles corchetes ('[' y ']'), 
 El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
 ```
 
-Una [variable](Var) muy común es `@syn`, que permite incluir una o varias palabras sinónimas separadas por comas.
+Una [variable](Vars) muy común es `@syn`, que permite incluir una o varias palabras sinónimas separadas por comas.
 
 Los [objetos](Objs) deben aparecer tras la descripción, con su nombre entre corchetes simples y el mismo esquema aproximado.
 
