@@ -1,7 +1,7 @@
 Las localidades se marcan con su [[nombre]] entre dobles corchetes ('[' y ']'), para poder distinguirlas de los [objetos](Objs). A continuación, se pueden incluir variables, y lo principal es, por supuesto, la descripción de la misma.
 
 ```Markdown
-[[Salón]]
+[[salon | Salón]]
 El salón es... antiguo. Parece como conservado en el tiempo por algún misterioso mecanismo. El [tresillo] se sitúa frente a un [televisor] y una [vieja radio](radio), con una [mesa] en el medio, mientras mientras tres puertas en los extremos permiten dirigirse a la [[cocina]](s), el [[dormitorio]](e) y a la [[calle]](n).
 ```
 
